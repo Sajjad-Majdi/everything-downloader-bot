@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="70%">
+      <stop offset="0" stop-color="#3b1477"/>
+      <stop offset="1" stop-color="#0c0420"/>
+    </radialGradient>
+    <linearGradient id="insta" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FEDA75"/>
+      <stop offset=".35" stop-color="#FA7E1E"/>
+      <stop offset=".7" stop-color="#D62976"/>
+      <stop offset="1" stop-color="#962FBF"/>
+    </linearGradient>
+    <linearGradient id="yt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF6B6B"/>
+      <stop offset="1" stop-color="#FF0033"/>
+    </linearGradient>
+    <linearGradient id="head" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e6e0ff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#b388ff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#b388ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000" flood-opacity=".45"/>
+    </filter>
+  </defs>
+  <rect width="640" height="640" fill="url(#bg)"/>
+  <circle cx="320" cy="400" r="190" fill="url(#glow)"/>
+  <g fill="none" stroke-linecap="round" stroke-width="44" filter="url(#sh)">
+    <path d="M178 112 C178 240 320 222 320 340" stroke="url(#yt)"/>
+    <path d="M462 112 C462 240 320 222 320 340" stroke="url(#insta)"/>
+    <path d="M320 104 L320 340" stroke="#ffffff"/>
+  </g>
+  <path filter="url(#sh)" fill="url(#head)"
+        d="M200 318 Q182 318 194 334 L304 470 Q320 490 336 470 L446 334 Q458 318 440 318 Z"/>
+  <path d="M300 344 L300 400 L348 372 Z" fill="#3b1477" stroke="#3b1477" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M196 500 L196 512 Q196 538 222 538 L418 538 Q444 538 444 512 L444 500"
+        fill="none" stroke="#ffffff" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" filter="url(#sh)"/>
+</svg>
